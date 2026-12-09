@@ -2,25 +2,25 @@
 uri = 'build/buildpack.tgz'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/node-engine:8.13.0'
+uri = 'docker://docker.io/paketobuildpacks/node-engine:8.14.1'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/node-run-script:2.3.64'
+uri = 'docker://docker.io/paketobuildpacks/node-run-script:2.3.65'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/npm-install:2.3.40'
+uri = 'docker://docker.io/paketobuildpacks/npm-install:2.3.41'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/httpd:1.2.0'
+uri = 'docker://docker.io/paketobuildpacks/httpd:1.2.1'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/nginx:1.4.0'
+uri = 'docker://docker.io/paketobuildpacks/nginx:1.4.1'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/yarn:2.6.1'
+uri = 'docker://docker.io/paketobuildpacks/yarn:2.6.2'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/yarn-install:2.7.33'
+uri = 'docker://docker.io/paketobuildpacks/yarn-install:2.7.34'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/procfile:5.15.10'
@@ -32,7 +32,7 @@ uri = 'docker://docker.io/paketobuildpacks/environment-variables:4.12.5'
 uri = 'docker://docker.io/paketobuildpacks/image-labels:4.14.9'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/watchexec:3.11.10'
+uri = 'docker://docker.io/paketobuildpacks/watchexec:3.11.11'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/ca-certificates:3.14.8'
