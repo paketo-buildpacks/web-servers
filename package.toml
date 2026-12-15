@@ -2,13 +2,13 @@
 uri = 'build/buildpack.tgz'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/node-engine:8.14.1'
+uri = 'docker://docker.io/paketobuildpacks/node-engine:9.0.0'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/node-run-script:2.3.65'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/npm-install:2.3.41'
+uri = 'docker://docker.io/paketobuildpacks/npm-install:2.4.0'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/httpd:1.2.1'
@@ -20,7 +20,7 @@ uri = 'docker://docker.io/paketobuildpacks/nginx:1.4.1'
 uri = 'docker://docker.io/paketobuildpacks/yarn:2.6.2'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/yarn-install:2.7.34'
+uri = 'docker://docker.io/paketobuildpacks/yarn-install:2.7.35'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/procfile:5.15.10'
